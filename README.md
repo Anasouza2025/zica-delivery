@@ -1,7 +1,5 @@
-# Titulo do documento
+# Zica Delivery 
 
-## Eu sou linda :D
+Descrição:Um aplicativo unico de entrega de alimentos, sobremas e muito mais!
 
-## Sou uma incrível jogadora de vôlei!
-
-Zica Delivery™
+coisas novas!
